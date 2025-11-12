@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đánh giá - BookStore</title>
+  <link rel="icon" type="image/png" href="media/logosach.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+ <style>
+    /* ====== GIỎ HÀNG ====== */
+    .cart-icon {
+      position: relative;
+      cursor: pointer;
+    }
+    .cart-icon span {
+      position: absolute;
+      top: -8px;
+      right: -10px;
+      background: red;
+      color: white;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 50%;
+    }
+    .cart-popup {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 60px;
+      width: 320px;
+      background: #fff;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      z-index: 999;
+      padding: 10px;
+    }
+    .cart-popup h3 {
+      margin-top: 0;
+      color: #004aad;
+      text-align: center;
+    }
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .cart-item img {
+      width: 40px;
+      height: 50px;
+      object-fit: cover;
+      margin-right: 10px;
+      border-radius: 6px;
+    }
+    .cart-item .remove {
+      color: red;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .cart-total {
+      text-align: right;
+      font-weight: bold;
+      margin-top: 10px;
+      color: #004aad;
+    }
+    .btn-checkout {
+      display: block;
+      background: #004aad;
+      color: #fff;
+      text-align: center;
+      padding: 8px;
+      border-radius: 8px;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+    .btn-checkout:hover {
+      background: #0062cc;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <a href="trangchu.html">
+      <div class="logo">📚 <span>BookStore</span></div>
+    </a>
+    <nav class="navbar">
+      <ul>
+        <li><a href="trangchu.html">Trang chủ</a></li>
+        <li><a href="theloai.html">Thể loại</a></li>
+        <li><a href="gioithieu.html">Giới thiệu</a></li>
+        <li><a href="lienhe.html">Liên hệ</a></li>
+        <li><a href="tintuc.html">Tin Tức</a></li>
+        <li><a href="danhgia.html">Đánh Giá</a></li>
+        <li><a href="dangnhap.html">Đăng nhập</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+
+  <!-- Danh sách đánh giá -->
+  <section class="reviews-section">
+    <h2>✨ Nhận xét mới nhất</h2>
+    <div class="review-list">
+      
+      <div class="review-item">
+        <h3>“Bí mật của thời gian”</h3>
+        <div class="rating">★★★★★</div>
+        <p>Một cuốn sách sâu sắc và cảm động. Cốt truyện khiến mình suy nghĩ rất nhiều về giá trị của hiện tại.</p>
+        <p class="reviewer">- Nguyễn Minh Anh</p>
+      </div>
+
+      <div class="review-item">
+        <h3>“Hành trình tới tương lai”</h3>
+        <div class="rating">★★★★☆</div>
+        <p>Cách kể chuyện mới mẻ, nhân vật sống động, nhưng đoạn cuối hơi nhanh. Dù vậy, vẫn rất đáng đọc!</p>
+        <p class="reviewer">- Trần Hữu Đức</p>
+      </div>
+
+      <div class="review-item">
+        <h3>“Tôi là ai giữa thế giới này”</h3>
+        <div class="rating">★★★★★</div>
+        <p>Mình đọc đi đọc lại 3 lần rồi mà vẫn thấy xúc động. Thật sự là một kiệt tác hiện đại.</p>
+        <p class="reviewer">- Lê Phương Nhi</p>
+      </div>
+
+    </div>
+
+    <!-- Form gửi đánh giá -->
+    <div class="review-form">
+      <h2>🖋 Gửi đánh giá của bạn</h2>
+      <form>
+        <label for="book-name">Tên sách:</label>
+        <input type="text" id="book-name" placeholder="Nhập tên sách bạn muốn đánh giá" required>
+
+        <label for="review">Cảm nhận của bạn:</label>
+        <textarea id="review" rows="5" placeholder="Viết cảm nhận của bạn tại đây..." required></textarea>
+
+        <label for="rating">Chọn số sao (1-5):</label>
+        <input type="number" id="rating" min="1" max="5" placeholder="1 - 5" required>
+
+        <button type="submit" class="btn">Gửi đánh giá</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3><span class="logo-icon">📚</span> BookStore</h3>
+        <p>BookStore mang đến trải nghiệm mua sách trực tuyến tiện lợi, đa dạng thể loại, chất lượng đảm bảo và giá cả hợp lý.</p>
+        <p><i class="fa-solid fa-location-dot"></i> 33 Đỗ Thừa Tự, Tân Quý, Tân Phú, TP. Hồ Chí Minh</p>
+        <p><i class="fa-solid fa-phone"></i> Hotline: 0123 456 789</p>
+        <p><i class="fa-solid fa-envelope"></i> Email: support@bookstore.vn</p>
+      </div>
+      <div class="footer-center">
+        <h4>Chấp nhận thanh toán</h4>
+        <div class="payment-logos">
+          <img src="media/visa.png" alt="">
+          <img src="media/paypal.png" alt="">
+          <img src="media/images.png" alt="">
+          <img src="media/pay.png" alt="">
+        </div>
+
+        <h4>Đối tác vận chuyển</h4>
+        <div class="shipping-logos">
+          <a href="https://ghtk.vn/" target="_blank"><img src="media/ghtk.jpg" alt="GHTK"></a>
+          <a href="https://ghn.vn/" target="_blank"><img src="media/ghn.png" alt="GHN"></a>
+          <a href="https://viettelpost.com.vn/" target="_blank"><img src="media/viettel.png" alt="Viettel Post"></a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h4>Kết nối với chúng tôi</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/groups/thegioimanga"><img src="media/face.png" alt="Facebook"></a>
+          <a href="https://www.instagram.com"><img src="media/ig.jpg" alt="Instagram"></a>
+          <a href="https://www.tiktok.com"><img src="media/tiktok.png" alt="TikTok"></a>
+          <a href="https://www.youtube.com"><img src="media/you.png" alt="YouTube"></a>
+        </div>
+
+        <h4>Tải ứng dụng BookStore</h4>
+        <div class="app-links">
+          <img src="media/ggp.png" alt="Google Play">
+          <img src="media/App_Store_(iOS).svg.png" alt="App Store">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 <strong>BookStore</strong>. Mọi quyền được bảo lưu.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

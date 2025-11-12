@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu | BookStore</title>
+     <link rel="icon" type="image/png" href="media/logosach.jpg">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-container {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 20px;
+            text-align: center;
+            line-height: 1.8;
+        }
+        .about-container h1 {
+            color: #0a4275;
+            font-size: 2.3rem;
+            margin-bottom: 15px;
+        }
+        .about-container p {
+            color: #333;
+            font-size: 1.1rem;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+        .about-img {
+            margin: 30px 0;
+        }
+        .about-img img {
+            width: 90%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .mission {
+            background-color: #f4f6f8;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        .mission h2 {
+            color: #0a4275;
+            margin-bottom: 10px;
+        }
+        .mission ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .mission ul li {
+            padding: 5px 0;
+            font-size: 1rem;
+        }
+        .cta {
+            margin-top: 40px;
+        }
+        .cta a {
+            display: inline-block;
+            background-color: #0a4275;
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .cta a:hover {
+            background-color: #08355e;
+        }.cart-icon {
+      position: relative;
+      cursor: pointer;
+    }
+    .cart-icon span {
+      position: absolute;
+      top: -8px;
+      right: -10px;
+      background: red;
+      color: white;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 50%;
+    }
+    .cart-popup {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 60px;
+      width: 320px;
+      background: #fff;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      z-index: 999;
+      padding: 10px;
+    }
+    .cart-popup h3 {
+      margin-top: 0;
+      color: #004aad;
+      text-align: center;
+    }
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .cart-item img {
+      width: 40px;
+      height: 50px;
+      object-fit: cover;
+      margin-right: 10px;
+      border-radius: 6px;
+    }
+    .cart-item .remove {
+      color: red;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .cart-total {
+      text-align: right;
+      font-weight: bold;
+      margin-top: 10px;
+      color: #004aad;
+    }
+    .btn-checkout {
+      display: block;
+      background: #004aad;
+      color: #fff;
+      text-align: center;
+      padding: 8px;
+      border-radius: 8px;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+    .btn-checkout:hover {
+      background: #0062cc;
+    }
+    </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <a href="trangchu.html">
+      <div class="logo">📚 <span>BookStore</span></div>
+    </a>
+    <nav class="navbar">
+      <ul>
+        <li><a href="trangchu.html">Trang chủ</a></li>
+        <li><a href="theloai.html">Thể loại</a></li>
+        <li><a href="gioithieu.html">Giới thiệu</a></li>
+        <li><a href="lienhe.html">Liên hệ</a></li>
+        <li><a href="tintuc.html">Tin Tức</a></li>
+        <li><a href="danhgia.html">Đánh Giá</a></li>
+        <li><a href="dangnhap.html">Đăng nhập</a></li>
+      </ul>
+    </nav>
+  </header>
+    <section class="about-container">
+        <h1>Về BookStore</h1>
+        <p>
+            <strong>BookStore</strong> là địa chỉ tin cậy dành cho những người yêu sách. 
+            Chúng tôi mong muốn mang đến không gian mua sắm hiện đại, thân thiện và đầy cảm hứng, 
+            giúp bạn dễ dàng tìm thấy những cuốn sách mình yêu thích từ văn học, kinh tế, 
+            kỹ năng sống cho đến truyện thiếu nhi.
+        </p>
+
+        <div class="about-img">
+            <img src="https://cdn.pixabay.com/photo/2015/09/05/21/51/books-925589_1280.jpg" alt="Giới thiệu BookStore">
+        </div>
+
+        <p>
+            Với sứ mệnh lan tỏa văn hóa đọc, <strong>BookStore</strong> luôn nỗ lực mang đến những cuốn sách chất lượng, 
+            dịch vụ tận tâm và trải nghiệm tuyệt vời cho khách hàng. 
+            Chúng tôi tin rằng sách không chỉ là nguồn tri thức mà còn là người bạn đồng hành trong cuộc sống.
+        </p>
+
+        <div class="mission">
+            <h2>Sứ mệnh & Giá trị cốt lõi</h2>
+            <ul>
+                <li>📖 Lan tỏa thói quen đọc sách trong cộng đồng.</li>
+                <li>💡 Cung cấp sản phẩm chất lượng, chính hãng, giá hợp lý.</li>
+                <li>❤️ Lấy trải nghiệm khách hàng làm trung tâm.</li>
+                <li>🚀 Giao hàng nhanh chóng, thanh toán linh hoạt.</li>
+            </ul>
+        </div>
+
+        <div class="cta">
+            <a href="theloai.html">Khám phá sách ngay</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h3><span class="logo-icon">📚</span> BookStore</h3>
+                <p>BookStore mang đến trải nghiệm mua sách trực tuyến tiện lợi, đa dạng thể loại, chất lượng đảm bảo và giá cả hợp lý.</p>
+                <p><i class="fa-solid fa-location-dot"></i> 33 Đỗ Thừa Tự, Tân Quý, Tân Phú, TP. Hồ Chí Minh</p>
+                <p><i class="fa-solid fa-phone"></i> Hotline: 0123 456 789</p>
+                <p><i class="fa-solid fa-envelope"></i> Email: support@bookstore.vn</p>
+            </div>
+          <div class="footer-center">
+      <h4>Chấp nhận thanh toán</h4>
+      <div class="payment-logos">
+        <img src="media/visa.png" alt="">
+        <img src="media/paypal.png" alt="Mastercard">
+        <img src="media/images.png" alt="MoMo">
+        <img src="media/pay.png" alt="VNPay">
+      </div>
+
+      <h4>Đối tác vận chuyển</h4>
+      <div class="shipping-logos">
+        <a href="https://ghtk.vn/" target="_blank"><img src="media/ghtk.jpg" alt="GHTK"></a>
+        <a href="https://ghn.vn/" target="_blank"><img src="media/ghn.png" alt="GHN"></a>
+        <a href="https://viettelpost.com.vn/" target="_blank"><img src="media/viettel.png" alt="Viettel Post"></a>
+      </div>
+    </div>
+
+    <div class="footer-right">
+      <h4>Đối tác vận chuyển</h4> <div class="shipping-logos"> <a href="https://ghtk.vn/" target="_blank"><img src="media/ghtk.jpg" alt="GHTK"></a> <a href="https://ghn.vn/" target="_blank"><img src="media/ghn.png" alt="GHN"></a> <a href="https://viettelpost.com.vn/" target="_blank"><img src="media/viettel.png" alt="Viettel Post"></a> </div>
+
+
+      <h4>Tải ứng dụng BookStore</h4>
+      <div class="app-links">
+        <img src="media/ggp.png" alt="Google Play">
+        <img src="media/App_Store_(iOS).svg.png" alt="App Store">
+      </div>
+    </div>
+  </div>
+
+
+        <div class="footer-bottom">
+            <p>© 2025 <strong>BookStore</strong>. Mọi quyền được bảo lưu.</p>
+        </div>
+    </footer>
+</body>
+</html>

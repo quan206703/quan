@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giáo trình Python cơ bản - BookStore</title>
+    <link rel="icon" type="image/png" href="media/logosach.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="trangchu.html"><div class="logo">📚 <span>BookStore</span></div></a>
+        <nav class="navbar">
+            <ul>
+                <li><a href="trangchu.html">Trang chủ</a></li>
+                <li><a href="theloai.html">Thể loại</a></li>
+                <li><a href="gioithieu.html">Giới thiệu</a></li>
+                <li><a href="lienhe.html">Liên hệ</a></li>
+                <li><a href="tintuc.html">Tin Tức</a></li>
+                <li><a href="danhgia.html">Đánh Giá</a></li>
+                <li><a href="dangnhap.html">Đăng nhập</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="product-detail-container">
+        <div class="product-image">
+            <img src="media/pỵthon.jpg" alt="Giáo trình Python cơ bản">
+        </div>
+        <div class="product-info">
+            <h1>Giáo trình Python cơ bản</h1>
+            <p class="price">120.000đ</p>
+            <p class="description">
+                Giáo trình nhập môn lập trình Python, tập trung vào cú pháp, cấu trúc dữ liệu cơ bản và các ứng dụng thực tế, là tài liệu cần thiết cho sinh viên ngành Khoa học máy tính.
+            </p>
+            <div class="quantity-selector">
+                <button id="decrease-qty">-</button>
+                <input type="number" id="product-qty" value="1" min="1">
+                <button id="increase-qty">+</button>
+            </div>
+            <button type="button" class="add-to-cart-btn">Thêm vào giỏ hàng</button>
+        </div>
+    </main>
+   <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3><span class="logo-icon">📚</span> BookStore</h3>
+        <p>BookStore mang đến trải nghiệm mua sách trực tuyến tiện lợi, đa dạng thể loại, chất lượng đảm bảo và giá cả hợp lý.</p>
+        <p><i class="fa-solid fa-location-dot"></i> 33 Đỗ Thừa Tự, Tân Quý, Tân Phú, TP. Hồ Chí Minh</p>
+        <p><i class="fa-solid fa-phone"></i> Hotline: 0123 456 789</p>
+        <p><i class="fa-solid fa-envelope"></i> Email: support@bookstore.vn</p>
+      </div>
+
+      <div class="footer-center">
+        <h4>Chấp nhận thanh toán</h4>
+        <div class="payment-logos">
+          <img src="media/visa.png" alt="">
+          <img src="media/paypal.png" alt="Mastercard">
+          <img src="media/images.png" alt="MoMo">
+          <img src="media/pay.png" alt="VNPay">
+        </div>
+
+        <h4>Đối tác vận chuyển</h4>
+        <div class="shipping-logos">
+          <a href="https://ghtk.vn/" target="_blank"><img src="media/ghtk.jpg" alt="GHTK"></a>
+          <a href="https://ghn.vn/" target="_blank"><img src="media/ghn.png" alt="GHN"></a>
+          <a href="https://viettelpost.com.vn/" target="_blank"><img src="media/viettel.png" alt="Viettel Post"></a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h4>Kết nối với chúng tôi</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/groups/thegioimanga"><img src="media/face.png" alt="Facebook"></a>
+          <a href="https://www.instagram.com"><img src="media/ig.jpg" alt="Instagram"></a>
+          <a href="https://www.tiktok.com"><img src="media/tiktok.png" alt="TikTok"></a>
+          <a href="https://www.youtube.com"><img src="media/you.png" alt="YouTube"></a>
+        </div>
+
+        <h4>Tải ứng dụng BookStore</h4>
+        <div class="app-links">
+          <img src="media/ggp.png" alt="Google Play">
+          <img src="media/App_Store_(iOS).svg.png" alt="App Store">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 <strong>BookStore</strong>. Mọi quyền được bảo lưu.</p>
+    </div>
+  </footer>
+           <script>
+  const decreaseBtn = document.getElementById('decrease-qty');
+  const increaseBtn = document.getElementById('increase-qty');
+  const qtyInput = document.getElementById('product-qty');
+
+  decreaseBtn.addEventListener('click', () => {
+   if (parseInt(qtyInput.value) > 1) {
+    qtyInput.value = parseInt(qtyInput.value) - 1;
+   }
+  });
+  increaseBtn.addEventListener('click', () => { qtyInput.value = parseInt(qtyInput.value) + 1; });
+ </script>
+</body>
+</html>
